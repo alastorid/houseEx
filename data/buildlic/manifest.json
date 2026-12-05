@@ -1,0 +1,174 @@
+{
+  "version": "2026-12-05",
+  "totalRecords": 117259,
+  "districts": {
+    "unknown": {
+      "path": "data/buildlic/50d8b4a941.json.gz",
+      "recordCount": 596,
+      "compressedBytes": 145660,
+      "hash": "0d4a9f415b90460f539a587565e67aebc75c829a7b97f56130a140fc6a3e181d"
+    },
+    "二林鎮": {
+      "path": "data/buildlic/23ae7512de.json.gz",
+      "recordCount": 4087,
+      "compressedBytes": 438469,
+      "hash": "57c2334b603c7c4d94b3f667b14c6df1a3fe6aef9a5579a63eb51e987a389d8d"
+    },
+    "二水鄉": {
+      "path": "data/buildlic/a5acf05e74.json.gz",
+      "recordCount": 767,
+      "compressedBytes": 86832,
+      "hash": "c2fe9753b631d2530141177b8c79169f4b9ac63b7e060065ede93caa282d65f8"
+    },
+    "伸港鄉": {
+      "path": "data/buildlic/caeaeb2a76.json.gz",
+      "recordCount": 4737,
+      "compressedBytes": 495703,
+      "hash": "436a414644570b8590272f27d4fa2056a19ec28587bb8aa309f89f644641fb25"
+    },
+    "北斗鎮": {
+      "path": "data/buildlic/c156be544b.json.gz",
+      "recordCount": 4874,
+      "compressedBytes": 476714,
+      "hash": "c680746804110eaa7af829056e4fef37e1440cbb97b905ad8be747bde078add6"
+    },
+    "和美鎮": {
+      "path": "data/buildlic/eeab7430c3.json.gz",
+      "recordCount": 9099,
+      "compressedBytes": 1007065,
+      "hash": "948ecc4c225de3aaee8573c45c2fa14620d5cb1a6d779993c3c585244399a0dd"
+    },
+    "員林市": {
+      "path": "data/buildlic/678ab59a84.json.gz",
+      "recordCount": 3996,
+      "compressedBytes": 658007,
+      "hash": "ffffe45b201fdd3bf7d6cf4ce1f9df07610d82f18be5beb2cc0f43b4ddef3646"
+    },
+    "員林鎮": {
+      "path": "data/buildlic/412f0266be.json.gz",
+      "recordCount": 193,
+      "compressedBytes": 77584,
+      "hash": "26424ec50c20bece6c9ed95c34278ed225e13aac86ccb2d70c044a1cba5781d0"
+    },
+    "埔心鄉": {
+      "path": "data/buildlic/4e42fa3e5c.json.gz",
+      "recordCount": 2798,
+      "compressedBytes": 318065,
+      "hash": "e4fc0f3db47493325ce0b926d7ac631f4d64bde2553e377a5a4ce1ee4d09e4a3"
+    },
+    "埔鹽鄉": {
+      "path": "data/buildlic/5f43a68219.json.gz",
+      "recordCount": 1754,
+      "compressedBytes": 199158,
+      "hash": "702750ee40a13200f65c7efbce4394f01a65b7d3df6c06c80927ea24ed768669"
+    },
+    "埤頭鄉": {
+      "path": "data/buildlic/dc5fba8898.json.gz",
+      "recordCount": 2208,
+      "compressedBytes": 229326,
+      "hash": "9042ed91e43152a6ee5ff6c3f6317d77b2fb1aba2a42ccbab07aaada8159842a"
+    },
+    "大城鄉": {
+      "path": "data/buildlic/5a5d8d4cbb.json.gz",
+      "recordCount": 616,
+      "compressedBytes": 73953,
+      "hash": "0e053843f5f110939c2cc6bb11735c42246f659913009052e3ef84aa48a373f8"
+    },
+    "大村鄉": {
+      "path": "data/buildlic/db4d1c20b6.json.gz",
+      "recordCount": 2233,
+      "compressedBytes": 284969,
+      "hash": "53a89aa9de0dd4d641e0a8f5b5dda555fddbac11471a874ce7efa9281f810bf5"
+    },
+    "彰化市": {
+      "path": "data/buildlic/e2d64d2483.json.gz",
+      "recordCount": 27998,
+      "compressedBytes": 2898959,
+      "hash": "dd093aba73c2c50aa84273e1ff4b382bc59a396d332e5320600f0dcd42e6211e"
+    },
+    "永靖鄉": {
+      "path": "data/buildlic/313a41deb5.json.gz",
+      "recordCount": 2048,
+      "compressedBytes": 221207,
+      "hash": "f18fd6212a01d4778294d10a9584cd66603cb990a8580d747f88c4e44600b1aa"
+    },
+    "溪州鄉": {
+      "path": "data/buildlic/35abb26f2e.json.gz",
+      "recordCount": 2132,
+      "compressedBytes": 227710,
+      "hash": "99de9b01fb8f32d5fcc7ae12b07c526bf57011e82ebfae8f9a75d57e903e3145"
+    },
+    "溪湖鎮": {
+      "path": "data/buildlic/240a37da0a.json.gz",
+      "recordCount": 6938,
+      "compressedBytes": 675522,
+      "hash": "ff9a3c1bae09da6d678c9fba92f069406e304adbabd090fee72f2e484fcba18e"
+    },
+    "田中鎮": {
+      "path": "data/buildlic/2c2fd9a1f6.json.gz",
+      "recordCount": 4271,
+      "compressedBytes": 453709,
+      "hash": "05123f783d7793ccc4affc60cc375e3396ddcd118a85e70e85de2456ef32f5b3"
+    },
+    "田尾鄉": {
+      "path": "data/buildlic/8d968c3878.json.gz",
+      "recordCount": 2003,
+      "compressedBytes": 208530,
+      "hash": "d24ce15f3d6096c1fa6e6ed4a87d16ca9b978da9ccfd193284dfcf6e6e247838"
+    },
+    "社頭鄉": {
+      "path": "data/buildlic/f52fa3c8b2.json.gz",
+      "recordCount": 3874,
+      "compressedBytes": 405080,
+      "hash": "8e33d8ec41209e3ce4763178c13cb6e71d6ef48b3333aa5457159504bb45fad1"
+    },
+    "福興鄉": {
+      "path": "data/buildlic/be1d41997c.json.gz",
+      "recordCount": 7332,
+      "compressedBytes": 681546,
+      "hash": "a3316f6a3e49783bbfb4e652b155459ac22cdd2543f6c7a513c176f1774c0ebc"
+    },
+    "秀水鄉": {
+      "path": "data/buildlic/c192809108.json.gz",
+      "recordCount": 4521,
+      "compressedBytes": 452491,
+      "hash": "9d1ffd3b69b7e38a80ce09689cc593cb6028f45c9cb35960170cc92dde6cb8da"
+    },
+    "竹塘鄉": {
+      "path": "data/buildlic/1d91ef888f.json.gz",
+      "recordCount": 780,
+      "compressedBytes": 74071,
+      "hash": "03bd60b19e9700dccf14b642747b1c2799d9cd5ba47ed790b9586037d4e95e09"
+    },
+    "線西鄉": {
+      "path": "data/buildlic/63945cc338.json.gz",
+      "recordCount": 2398,
+      "compressedBytes": 295220,
+      "hash": "03e42f7476815a541c7883dc9dc2fac9591c5373940a0beef6cf6e279488aee1"
+    },
+    "芬園鄉": {
+      "path": "data/buildlic/4d3ea5b3aa.json.gz",
+      "recordCount": 1762,
+      "compressedBytes": 182941,
+      "hash": "2c8f413f687071cf1fce6794a98a79859dea675d72dc21801a11ab0ce458b7d6"
+    },
+    "花壇鄉": {
+      "path": "data/buildlic/5bf373d35e.json.gz",
+      "recordCount": 3703,
+      "compressedBytes": 427784,
+      "hash": "fa22f98cd4f4b7348bcd4b1f3ce4b27768ccfe18c0114059cf417f4caaeca8a0"
+    },
+    "芳苑鄉": {
+      "path": "data/buildlic/ed99d3e495.json.gz",
+      "recordCount": 1566,
+      "compressedBytes": 222850,
+      "hash": "0dc3346ac28ab9379a8408cf3e04b4a30a18c8be290d2ab8e66c158a9a5f5c04"
+    },
+    "鹿港鎮": {
+      "path": "data/buildlic/b8408ca928.json.gz",
+      "recordCount": 8814,
+      "compressedBytes": 1019021,
+      "hash": "ccd505bfca125d543ac59e8ae97c169609815887420638b4368129225499a8ce"
+    }
+  }
+}
