@@ -1,0 +1,2819 @@
+{
+  "generatedAt": "2026-12-08T07:37:44.528782+00:00",
+  "budgets": {
+    "index.sqlite.gz": 26214400,
+    "shard.sqlite.gz": 47185920,
+    "script.js": 307200,
+    "styles.css": 81920
+  },
+  "files": [
+    {
+      "file": "data/db/index.sqlite.gz",
+      "label": "index.sqlite.gz",
+      "bytes": 5637351,
+      "budgetBytes": 26214400,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/unknown.sqlite.gz",
+      "label": "taipei/unknown.sqlite.gz",
+      "bytes": 4929,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/512f9148.sqlite.gz",
+      "label": "taipei/512f9148.sqlite.gz",
+      "bytes": 40550645,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/5e12352b.sqlite.gz",
+      "label": "taipei/5e12352b.sqlite.gz",
+      "bytes": 16070712,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/89a6d092.sqlite.gz",
+      "label": "taipei/89a6d092.sqlite.gz",
+      "bytes": 20287605,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/55d32af5.sqlite.gz",
+      "label": "taipei/55d32af5.sqlite.gz",
+      "bytes": 29356174,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/970fb05c.sqlite.gz",
+      "label": "taipei/970fb05c.sqlite.gz",
+      "bytes": 24291004,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/96c36c83.sqlite.gz",
+      "label": "taipei/96c36c83.sqlite.gz",
+      "bytes": 12137519,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/bacdceea.sqlite.gz",
+      "label": "taipei/bacdceea.sqlite.gz",
+      "bytes": 22552367,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/bb9765d7.sqlite.gz",
+      "label": "taipei/bb9765d7.sqlite.gz",
+      "bytes": 14194420,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/3f3f8e61.sqlite.gz",
+      "label": "taipei/3f3f8e61.sqlite.gz",
+      "bytes": 26356022,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/fa47d8f7.sqlite.gz",
+      "label": "taipei/fa47d8f7.sqlite.gz",
+      "bytes": 22579751,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/9465595c.sqlite.gz",
+      "label": "taipei/9465595c.sqlite.gz",
+      "bytes": 17046512,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taipei/6904703c.sqlite.gz",
+      "label": "taipei/6904703c.sqlite.gz",
+      "bytes": 17479434,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/unknown.sqlite.gz",
+      "label": "taichung/unknown.sqlite.gz",
+      "bytes": 85295,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/cbd7c199.sqlite.gz",
+      "label": "taichung/cbd7c199.sqlite.gz",
+      "bytes": 4296953,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/45d0bc5f.sqlite.gz",
+      "label": "taichung/45d0bc5f.sqlite.gz",
+      "bytes": 28961706,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/63ce57c5__01.sqlite.gz",
+      "label": "taichung/63ce57c5__01.sqlite.gz",
+      "bytes": 23510150,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/63ce57c5__02.sqlite.gz",
+      "label": "taichung/63ce57c5__02.sqlite.gz",
+      "bytes": 23100766,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/63ce57c5__03.sqlite.gz",
+      "label": "taichung/63ce57c5__03.sqlite.gz",
+      "bytes": 23133536,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/19ea2059.sqlite.gz",
+      "label": "taichung/19ea2059.sqlite.gz",
+      "bytes": 23053396,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/bec59908.sqlite.gz",
+      "label": "taichung/bec59908.sqlite.gz",
+      "bytes": 34423819,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/ce0f0291.sqlite.gz",
+      "label": "taichung/ce0f0291.sqlite.gz",
+      "bytes": 4834568,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/6ad5688e.sqlite.gz",
+      "label": "taichung/6ad5688e.sqlite.gz",
+      "bytes": 351511,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/fbffe585.sqlite.gz",
+      "label": "taichung/fbffe585.sqlite.gz",
+      "bytes": 2872351,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/3f3f8e61.sqlite.gz",
+      "label": "taichung/3f3f8e61.sqlite.gz",
+      "bytes": 1177462,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/96ee6fc6.sqlite.gz",
+      "label": "taichung/96ee6fc6.sqlite.gz",
+      "bytes": 5553405,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/4ec788ce.sqlite.gz",
+      "label": "taichung/4ec788ce.sqlite.gz",
+      "bytes": 4842163,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/34d80232.sqlite.gz",
+      "label": "taichung/34d80232.sqlite.gz",
+      "bytes": 21790308,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/b7e3a1f5.sqlite.gz",
+      "label": "taichung/b7e3a1f5.sqlite.gz",
+      "bytes": 8942227,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/c50a2eeb.sqlite.gz",
+      "label": "taichung/c50a2eeb.sqlite.gz",
+      "bytes": 28405536,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/dba42857.sqlite.gz",
+      "label": "taichung/dba42857.sqlite.gz",
+      "bytes": 2146088,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/f241fd43.sqlite.gz",
+      "label": "taichung/f241fd43.sqlite.gz",
+      "bytes": 4593181,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/7cf504e8.sqlite.gz",
+      "label": "taichung/7cf504e8.sqlite.gz",
+      "bytes": 10158518,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/e4864982.sqlite.gz",
+      "label": "taichung/e4864982.sqlite.gz",
+      "bytes": 12527984,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/32927de2.sqlite.gz",
+      "label": "taichung/32927de2.sqlite.gz",
+      "bytes": 14951572,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/a5c7afd1.sqlite.gz",
+      "label": "taichung/a5c7afd1.sqlite.gz",
+      "bytes": 11858256,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/151c5794.sqlite.gz",
+      "label": "taichung/151c5794.sqlite.gz",
+      "bytes": 13296689,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/4a972125.sqlite.gz",
+      "label": "taichung/4a972125.sqlite.gz",
+      "bytes": 14424144,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/2da761ef.sqlite.gz",
+      "label": "taichung/2da761ef.sqlite.gz",
+      "bytes": 1058581,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/0f83b0e2.sqlite.gz",
+      "label": "taichung/0f83b0e2.sqlite.gz",
+      "bytes": 5226347,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/aa8ffb87.sqlite.gz",
+      "label": "taichung/aa8ffb87.sqlite.gz",
+      "bytes": 19451956,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/18a265be__01.sqlite.gz",
+      "label": "taichung/18a265be__01.sqlite.gz",
+      "bytes": 19356629,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/18a265be__02.sqlite.gz",
+      "label": "taichung/18a265be__02.sqlite.gz",
+      "bytes": 19304974,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/18a265be__03.sqlite.gz",
+      "label": "taichung/18a265be__03.sqlite.gz",
+      "bytes": 19258246,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/51b91edc.sqlite.gz",
+      "label": "taichung/51b91edc.sqlite.gz",
+      "bytes": 14595518,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/fa954c92.sqlite.gz",
+      "label": "taichung/fa954c92.sqlite.gz",
+      "bytes": 6950172,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taichung/46279641.sqlite.gz",
+      "label": "taichung/46279641.sqlite.gz",
+      "bytes": 10729107,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/keelung/unknown.sqlite.gz",
+      "label": "keelung/unknown.sqlite.gz",
+      "bytes": 15055,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/keelung/bec02cc1.sqlite.gz",
+      "label": "keelung/bec02cc1.sqlite.gz",
+      "bytes": 5662533,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/keelung/512f9148.sqlite.gz",
+      "label": "keelung/512f9148.sqlite.gz",
+      "bytes": 4012037,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/keelung/5e12352b.sqlite.gz",
+      "label": "keelung/5e12352b.sqlite.gz",
+      "bytes": 8737776,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/keelung/827462d3.sqlite.gz",
+      "label": "keelung/827462d3.sqlite.gz",
+      "bytes": 3200160,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/keelung/89a6d092.sqlite.gz",
+      "label": "keelung/89a6d092.sqlite.gz",
+      "bytes": 6932209,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/keelung/db11ba75.sqlite.gz",
+      "label": "keelung/db11ba75.sqlite.gz",
+      "bytes": 10953132,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/keelung/88ce87c2.sqlite.gz",
+      "label": "keelung/88ce87c2.sqlite.gz",
+      "bytes": 5371695,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/unknown.sqlite.gz",
+      "label": "tainan/unknown.sqlite.gz",
+      "bytes": 44884,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/390e4e15.sqlite.gz",
+      "label": "tainan/390e4e15.sqlite.gz",
+      "bytes": 1832874,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/469ad9b8.sqlite.gz",
+      "label": "tainan/469ad9b8.sqlite.gz",
+      "bytes": 1778463,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/b5e9c4c5.sqlite.gz",
+      "label": "tainan/b5e9c4c5.sqlite.gz",
+      "bytes": 11655429,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/8fb622e9.sqlite.gz",
+      "label": "tainan/8fb622e9.sqlite.gz",
+      "bytes": 12748141,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/ba085a2e.sqlite.gz",
+      "label": "tainan/ba085a2e.sqlite.gz",
+      "bytes": 6342260,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/adbf1840.sqlite.gz",
+      "label": "tainan/adbf1840.sqlite.gz",
+      "bytes": 1951473,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/45d0bc5f.sqlite.gz",
+      "label": "tainan/45d0bc5f.sqlite.gz",
+      "bytes": 16291105,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/66b6d2ba.sqlite.gz",
+      "label": "tainan/66b6d2ba.sqlite.gz",
+      "bytes": 641178,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/5a024d3f.sqlite.gz",
+      "label": "tainan/5a024d3f.sqlite.gz",
+      "bytes": 448615,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/19ea2059.sqlite.gz",
+      "label": "tainan/19ea2059.sqlite.gz",
+      "bytes": 13040354,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/7875292b.sqlite.gz",
+      "label": "tainan/7875292b.sqlite.gz",
+      "bytes": 10607553,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/1a611ea1.sqlite.gz",
+      "label": "tainan/1a611ea1.sqlite.gz",
+      "bytes": 966645,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/075c1517.sqlite.gz",
+      "label": "tainan/075c1517.sqlite.gz",
+      "bytes": 2749654,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/5c7cb1c3.sqlite.gz",
+      "label": "tainan/5c7cb1c3.sqlite.gz",
+      "bytes": 27237932,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/18b07e7c.sqlite.gz",
+      "label": "tainan/18b07e7c.sqlite.gz",
+      "bytes": 4466457,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/799b0700.sqlite.gz",
+      "label": "tainan/799b0700.sqlite.gz",
+      "bytes": 14339917,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/2a5c820d.sqlite.gz",
+      "label": "tainan/2a5c820d.sqlite.gz",
+      "bytes": 2736232,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/babb80f3.sqlite.gz",
+      "label": "tainan/babb80f3.sqlite.gz",
+      "bytes": 1550270,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/6b782374.sqlite.gz",
+      "label": "tainan/6b782374.sqlite.gz",
+      "bytes": 879120,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/6e8829ac.sqlite.gz",
+      "label": "tainan/6e8829ac.sqlite.gz",
+      "bytes": 519893,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/b8d88e13.sqlite.gz",
+      "label": "tainan/b8d88e13.sqlite.gz",
+      "bytes": 2092031,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/678c901c.sqlite.gz",
+      "label": "tainan/678c901c.sqlite.gz",
+      "bytes": 3952498,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/6058f8c1.sqlite.gz",
+      "label": "tainan/6058f8c1.sqlite.gz",
+      "bytes": 7608292,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/8bc38cb1.sqlite.gz",
+      "label": "tainan/8bc38cb1.sqlite.gz",
+      "bytes": 8892848,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/7cf504e8.sqlite.gz",
+      "label": "tainan/7cf504e8.sqlite.gz",
+      "bytes": 23582217,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/198c6eff.sqlite.gz",
+      "label": "tainan/198c6eff.sqlite.gz",
+      "bytes": 1964778,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/3404677e.sqlite.gz",
+      "label": "tainan/3404677e.sqlite.gz",
+      "bytes": 2391775,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/889f86c4.sqlite.gz",
+      "label": "tainan/889f86c4.sqlite.gz",
+      "bytes": 740801,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/b9bc3685.sqlite.gz",
+      "label": "tainan/b9bc3685.sqlite.gz",
+      "bytes": 10161008,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/f800187a.sqlite.gz",
+      "label": "tainan/f800187a.sqlite.gz",
+      "bytes": 37587709,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/1ecdacf3.sqlite.gz",
+      "label": "tainan/1ecdacf3.sqlite.gz",
+      "bytes": 1340934,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/0a80aaa9.sqlite.gz",
+      "label": "tainan/0a80aaa9.sqlite.gz",
+      "bytes": 2696840,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/4857fe8e.sqlite.gz",
+      "label": "tainan/4857fe8e.sqlite.gz",
+      "bytes": 2915276,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/550f8fc0.sqlite.gz",
+      "label": "tainan/550f8fc0.sqlite.gz",
+      "bytes": 4280641,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/b5a0943f.sqlite.gz",
+      "label": "tainan/b5a0943f.sqlite.gz",
+      "bytes": 2829520,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/beccfa4f.sqlite.gz",
+      "label": "tainan/beccfa4f.sqlite.gz",
+      "bytes": 5289915,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/tainan/879ddf71.sqlite.gz",
+      "label": "tainan/879ddf71.sqlite.gz",
+      "bytes": 404107,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/unknown.sqlite.gz",
+      "label": "kaohsiung/unknown.sqlite.gz",
+      "bytes": 107007,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/3254363d.sqlite.gz",
+      "label": "kaohsiung/3254363d.sqlite.gz",
+      "bytes": 46027320,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/473faae9.sqlite.gz",
+      "label": "kaohsiung/473faae9.sqlite.gz",
+      "bytes": 15660493,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/65acfdb7.sqlite.gz",
+      "label": "kaohsiung/65acfdb7.sqlite.gz",
+      "bytes": 785254,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/835a1430.sqlite.gz",
+      "label": "kaohsiung/835a1430.sqlite.gz",
+      "bytes": 886829,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/67c34fcf.sqlite.gz",
+      "label": "kaohsiung/67c34fcf.sqlite.gz",
+      "bytes": 7673194,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/a31ad639.sqlite.gz",
+      "label": "kaohsiung/a31ad639.sqlite.gz",
+      "bytes": 21667928,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/10ae951b.sqlite.gz",
+      "label": "kaohsiung/10ae951b.sqlite.gz",
+      "bytes": 14153976,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/907adb6f.sqlite.gz",
+      "label": "kaohsiung/907adb6f.sqlite.gz",
+      "bytes": 3459196,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/7adae7e2.sqlite.gz",
+      "label": "kaohsiung/7adae7e2.sqlite.gz",
+      "bytes": 4718007,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/9bb35663.sqlite.gz",
+      "label": "kaohsiung/9bb35663.sqlite.gz",
+      "bytes": 14437921,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/d5b0e2d1.sqlite.gz",
+      "label": "kaohsiung/d5b0e2d1.sqlite.gz",
+      "bytes": 10100974,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/3ee8297e.sqlite.gz",
+      "label": "kaohsiung/3ee8297e.sqlite.gz",
+      "bytes": 30597776,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/fb4c57cf.sqlite.gz",
+      "label": "kaohsiung/fb4c57cf.sqlite.gz",
+      "bytes": 989161,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/43f4c8fa.sqlite.gz",
+      "label": "kaohsiung/43f4c8fa.sqlite.gz",
+      "bytes": 9527190,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/12773a53.sqlite.gz",
+      "label": "kaohsiung/12773a53.sqlite.gz",
+      "bytes": 2757822,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/8ea4f1db.sqlite.gz",
+      "label": "kaohsiung/8ea4f1db.sqlite.gz",
+      "bytes": 495347,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/5b13ddd1.sqlite.gz",
+      "label": "kaohsiung/5b13ddd1.sqlite.gz",
+      "bytes": 813358,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/eee36e96.sqlite.gz",
+      "label": "kaohsiung/eee36e96.sqlite.gz",
+      "bytes": 5915976,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/2266ac47.sqlite.gz",
+      "label": "kaohsiung/2266ac47.sqlite.gz",
+      "bytes": 164222,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/bc1b6b1a.sqlite.gz",
+      "label": "kaohsiung/bc1b6b1a.sqlite.gz",
+      "bytes": 2862913,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/a010f4cf.sqlite.gz",
+      "label": "kaohsiung/a010f4cf.sqlite.gz",
+      "bytes": 33949885,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/932f713d.sqlite.gz",
+      "label": "kaohsiung/932f713d.sqlite.gz",
+      "bytes": 8328568,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/4f977925.sqlite.gz",
+      "label": "kaohsiung/4f977925.sqlite.gz",
+      "bytes": 719965,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/ef1ea80b.sqlite.gz",
+      "label": "kaohsiung/ef1ea80b.sqlite.gz",
+      "bytes": 3792522,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/856b54a5.sqlite.gz",
+      "label": "kaohsiung/856b54a5.sqlite.gz",
+      "bytes": 3940602,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/5eeccde1.sqlite.gz",
+      "label": "kaohsiung/5eeccde1.sqlite.gz",
+      "bytes": 661547,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/dd66c62e.sqlite.gz",
+      "label": "kaohsiung/dd66c62e.sqlite.gz",
+      "bytes": 359084,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/7cfe9b2b.sqlite.gz",
+      "label": "kaohsiung/7cfe9b2b.sqlite.gz",
+      "bytes": 3033001,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/eb16a689.sqlite.gz",
+      "label": "kaohsiung/eb16a689.sqlite.gz",
+      "bytes": 26045866,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/5938f245.sqlite.gz",
+      "label": "kaohsiung/5938f245.sqlite.gz",
+      "bytes": 76893,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/7f899107.sqlite.gz",
+      "label": "kaohsiung/7f899107.sqlite.gz",
+      "bytes": 1485898,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/36ccfd32.sqlite.gz",
+      "label": "kaohsiung/36ccfd32.sqlite.gz",
+      "bytes": 3933443,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/eebd4976.sqlite.gz",
+      "label": "kaohsiung/eebd4976.sqlite.gz",
+      "bytes": 140778,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/a420726a.sqlite.gz",
+      "label": "kaohsiung/a420726a.sqlite.gz",
+      "bytes": 2041815,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/86d106e9.sqlite.gz",
+      "label": "kaohsiung/86d106e9.sqlite.gz",
+      "bytes": 6092639,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/ac7de271.sqlite.gz",
+      "label": "kaohsiung/ac7de271.sqlite.gz",
+      "bytes": 38517618,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/e1d51174.sqlite.gz",
+      "label": "kaohsiung/e1d51174.sqlite.gz",
+      "bytes": 3924111,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kaohsiung/0a339504.sqlite.gz",
+      "label": "kaohsiung/0a339504.sqlite.gz",
+      "bytes": 23991858,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/unknown.sqlite.gz",
+      "label": "new-taipei/unknown.sqlite.gz",
+      "bytes": 78573,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/e7573866.sqlite.gz",
+      "label": "new-taipei/e7573866.sqlite.gz",
+      "bytes": 16120563,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/ef1de3c0.sqlite.gz",
+      "label": "new-taipei/ef1de3c0.sqlite.gz",
+      "bytes": 4297426,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/83496e52.sqlite.gz",
+      "label": "new-taipei/83496e52.sqlite.gz",
+      "bytes": 45087595,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/dd3294ca.sqlite.gz",
+      "label": "new-taipei/dd3294ca.sqlite.gz",
+      "bytes": 46283680,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/89ce90c2.sqlite.gz",
+      "label": "new-taipei/89ce90c2.sqlite.gz",
+      "bytes": 16218867,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/ad431b45.sqlite.gz",
+      "label": "new-taipei/ad431b45.sqlite.gz",
+      "bytes": 7600203,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/0cd5a53d.sqlite.gz",
+      "label": "new-taipei/0cd5a53d.sqlite.gz",
+      "bytes": 29096598,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/282e0d98.sqlite.gz",
+      "label": "new-taipei/282e0d98.sqlite.gz",
+      "bytes": 343250,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/571b6121.sqlite.gz",
+      "label": "new-taipei/571b6121.sqlite.gz",
+      "bytes": 330360,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/b27b4744.sqlite.gz",
+      "label": "new-taipei/b27b4744.sqlite.gz",
+      "bytes": 40221534,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/5f340b2e__01.sqlite.gz",
+      "label": "new-taipei/5f340b2e__01.sqlite.gz",
+      "bytes": 17296562,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/5f340b2e__02.sqlite.gz",
+      "label": "new-taipei/5f340b2e__02.sqlite.gz",
+      "bytes": 17018671,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/5f340b2e__03.sqlite.gz",
+      "label": "new-taipei/5f340b2e__03.sqlite.gz",
+      "bytes": 17095641,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/fbbe16ee__01.sqlite.gz",
+      "label": "new-taipei/fbbe16ee__01.sqlite.gz",
+      "bytes": 19776252,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/fbbe16ee__02.sqlite.gz",
+      "label": "new-taipei/fbbe16ee__02.sqlite.gz",
+      "bytes": 20158187,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/fbbe16ee__03.sqlite.gz",
+      "label": "new-taipei/fbbe16ee__03.sqlite.gz",
+      "bytes": 19693841,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/d53819e6.sqlite.gz",
+      "label": "new-taipei/d53819e6.sqlite.gz",
+      "bytes": 31661360,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/dbe0064a.sqlite.gz",
+      "label": "new-taipei/dbe0064a.sqlite.gz",
+      "bytes": 15466578,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/827ad895.sqlite.gz",
+      "label": "new-taipei/827ad895.sqlite.gz",
+      "bytes": 18834401,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/7ddb1002.sqlite.gz",
+      "label": "new-taipei/7ddb1002.sqlite.gz",
+      "bytes": 35757188,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/f7251912.sqlite.gz",
+      "label": "new-taipei/f7251912.sqlite.gz",
+      "bytes": 9641919,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/17613eab__01.sqlite.gz",
+      "label": "new-taipei/17613eab__01.sqlite.gz",
+      "bytes": 21170604,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/17613eab__02.sqlite.gz",
+      "label": "new-taipei/17613eab__02.sqlite.gz",
+      "bytes": 21079646,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/17613eab__03.sqlite.gz",
+      "label": "new-taipei/17613eab__03.sqlite.gz",
+      "bytes": 21245003,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/3713c373.sqlite.gz",
+      "label": "new-taipei/3713c373.sqlite.gz",
+      "bytes": 2306301,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/60877170.sqlite.gz",
+      "label": "new-taipei/60877170.sqlite.gz",
+      "bytes": 130598,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/5024b74b.sqlite.gz",
+      "label": "new-taipei/5024b74b.sqlite.gz",
+      "bytes": 2469573,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/2359dfe3.sqlite.gz",
+      "label": "new-taipei/2359dfe3.sqlite.gz",
+      "bytes": 405166,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/a0d0b2d1.sqlite.gz",
+      "label": "new-taipei/a0d0b2d1.sqlite.gz",
+      "bytes": 499202,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/b0214301.sqlite.gz",
+      "label": "new-taipei/b0214301.sqlite.gz",
+      "bytes": 1742286,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/c5c3fc41.sqlite.gz",
+      "label": "new-taipei/c5c3fc41.sqlite.gz",
+      "bytes": 15921524,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/34de520f.sqlite.gz",
+      "label": "new-taipei/34de520f.sqlite.gz",
+      "bytes": 781011,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/36459a92.sqlite.gz",
+      "label": "new-taipei/36459a92.sqlite.gz",
+      "bytes": 1777985,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/8bf9df55.sqlite.gz",
+      "label": "new-taipei/8bf9df55.sqlite.gz",
+      "bytes": 791710,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/new-taipei/44f302da.sqlite.gz",
+      "label": "new-taipei/44f302da.sqlite.gz",
+      "bytes": 12770031,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/unknown.sqlite.gz",
+      "label": "yilan/unknown.sqlite.gz",
+      "bytes": 8965,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/408330a3.sqlite.gz",
+      "label": "yilan/408330a3.sqlite.gz",
+      "bytes": 3946553,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/3b37b9f2.sqlite.gz",
+      "label": "yilan/3b37b9f2.sqlite.gz",
+      "bytes": 7843212,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/b2f3ead2.sqlite.gz",
+      "label": "yilan/b2f3ead2.sqlite.gz",
+      "bytes": 7133839,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/d764abfb.sqlite.gz",
+      "label": "yilan/d764abfb.sqlite.gz",
+      "bytes": 324745,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/0cd29507.sqlite.gz",
+      "label": "yilan/0cd29507.sqlite.gz",
+      "bytes": 4422891,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/e7fb826e.sqlite.gz",
+      "label": "yilan/e7fb826e.sqlite.gz",
+      "bytes": 3628527,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/e7d4c233.sqlite.gz",
+      "label": "yilan/e7d4c233.sqlite.gz",
+      "bytes": 340984,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/7b808f2b.sqlite.gz",
+      "label": "yilan/7b808f2b.sqlite.gz",
+      "bytes": 13695403,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/dcbfd0f7.sqlite.gz",
+      "label": "yilan/dcbfd0f7.sqlite.gz",
+      "bytes": 9070044,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/13746ddd.sqlite.gz",
+      "label": "yilan/13746ddd.sqlite.gz",
+      "bytes": 8078661,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/9feced19.sqlite.gz",
+      "label": "yilan/9feced19.sqlite.gz",
+      "bytes": 3979284,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yilan/66027a58.sqlite.gz",
+      "label": "yilan/66027a58.sqlite.gz",
+      "bytes": 3418965,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/unknown.sqlite.gz",
+      "label": "taoyuan/unknown.sqlite.gz",
+      "bytes": 34023,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/0a793fdf__01.sqlite.gz",
+      "label": "taoyuan/0a793fdf__01.sqlite.gz",
+      "bytes": 31730010,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/0a793fdf__02.sqlite.gz",
+      "label": "taoyuan/0a793fdf__02.sqlite.gz",
+      "bytes": 31869914,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/0a793fdf__03.sqlite.gz",
+      "label": "taoyuan/0a793fdf__03.sqlite.gz",
+      "bytes": 31738588,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/be748466.sqlite.gz",
+      "label": "taoyuan/be748466.sqlite.gz",
+      "bytes": 34748374,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/98e4e361.sqlite.gz",
+      "label": "taoyuan/98e4e361.sqlite.gz",
+      "bytes": 24822772,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/02dc0dff.sqlite.gz",
+      "label": "taoyuan/02dc0dff.sqlite.gz",
+      "bytes": 11886800,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/bab1755f.sqlite.gz",
+      "label": "taoyuan/bab1755f.sqlite.gz",
+      "bytes": 33198288,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/57e6ef3b.sqlite.gz",
+      "label": "taoyuan/57e6ef3b.sqlite.gz",
+      "bytes": 610139,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/d726ff20.sqlite.gz",
+      "label": "taoyuan/d726ff20.sqlite.gz",
+      "bytes": 8345648,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/85d6ba76__01.sqlite.gz",
+      "label": "taoyuan/85d6ba76__01.sqlite.gz",
+      "bytes": 29833314,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/85d6ba76__02.sqlite.gz",
+      "label": "taoyuan/85d6ba76__02.sqlite.gz",
+      "bytes": 29773657,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/85d6ba76__03.sqlite.gz",
+      "label": "taoyuan/85d6ba76__03.sqlite.gz",
+      "bytes": 29633802,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/0063be39.sqlite.gz",
+      "label": "taoyuan/0063be39.sqlite.gz",
+      "bytes": 35481389,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/833601d5.sqlite.gz",
+      "label": "taoyuan/833601d5.sqlite.gz",
+      "bytes": 31287737,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/9960c626.sqlite.gz",
+      "label": "taoyuan/9960c626.sqlite.gz",
+      "bytes": 19239726,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/9d1d5dac.sqlite.gz",
+      "label": "taoyuan/9d1d5dac.sqlite.gz",
+      "bytes": 19689390,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taoyuan/c1667c76.sqlite.gz",
+      "label": "taoyuan/c1667c76.sqlite.gz",
+      "bytes": 41884013,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-city/20838c9d.sqlite.gz",
+      "label": "chiayi-city/20838c9d.sqlite.gz",
+      "bytes": 31005832,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/unknown.sqlite.gz",
+      "label": "hsinchu-county/unknown.sqlite.gz",
+      "bytes": 25728,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/e1d61872.sqlite.gz",
+      "label": "hsinchu-county/e1d61872.sqlite.gz",
+      "bytes": 289376,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/ceb3c2a0.sqlite.gz",
+      "label": "hsinchu-county/ceb3c2a0.sqlite.gz",
+      "bytes": 913148,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/2d78caee.sqlite.gz",
+      "label": "hsinchu-county/2d78caee.sqlite.gz",
+      "bytes": 3711902,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/d9e1d85f.sqlite.gz",
+      "label": "hsinchu-county/d9e1d85f.sqlite.gz",
+      "bytes": 613614,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/dd48d012.sqlite.gz",
+      "label": "hsinchu-county/dd48d012.sqlite.gz",
+      "bytes": 720534,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/5a5ccb0b.sqlite.gz",
+      "label": "hsinchu-county/5a5ccb0b.sqlite.gz",
+      "bytes": 4815694,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/9ce082fe.sqlite.gz",
+      "label": "hsinchu-county/9ce082fe.sqlite.gz",
+      "bytes": 9670053,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/6667f184.sqlite.gz",
+      "label": "hsinchu-county/6667f184.sqlite.gz",
+      "bytes": 1440511,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/a2611992.sqlite.gz",
+      "label": "hsinchu-county/a2611992.sqlite.gz",
+      "bytes": 14116593,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/2b3926f5.sqlite.gz",
+      "label": "hsinchu-county/2b3926f5.sqlite.gz",
+      "bytes": 42582355,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/6981d6d0.sqlite.gz",
+      "label": "hsinchu-county/6981d6d0.sqlite.gz",
+      "bytes": 14595554,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/ed837346.sqlite.gz",
+      "label": "hsinchu-county/ed837346.sqlite.gz",
+      "bytes": 2940418,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-county/c6183edf.sqlite.gz",
+      "label": "hsinchu-county/c6183edf.sqlite.gz",
+      "bytes": 2432776,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/unknown.sqlite.gz",
+      "label": "miaoli/unknown.sqlite.gz",
+      "bytes": 17530,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/fa8c9668.sqlite.gz",
+      "label": "miaoli/fa8c9668.sqlite.gz",
+      "bytes": 1053067,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/01bf8a9f.sqlite.gz",
+      "label": "miaoli/01bf8a9f.sqlite.gz",
+      "bytes": 1506879,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/3ead11cf.sqlite.gz",
+      "label": "miaoli/3ead11cf.sqlite.gz",
+      "bytes": 3035231,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/c87bf264.sqlite.gz",
+      "label": "miaoli/c87bf264.sqlite.gz",
+      "bytes": 1233928,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/2a731c60.sqlite.gz",
+      "label": "miaoli/2a731c60.sqlite.gz",
+      "bytes": 938320,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/36e896c5.sqlite.gz",
+      "label": "miaoli/36e896c5.sqlite.gz",
+      "bytes": 1342901,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/e756b1df.sqlite.gz",
+      "label": "miaoli/e756b1df.sqlite.gz",
+      "bytes": 3908860,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/aeed9d24.sqlite.gz",
+      "label": "miaoli/aeed9d24.sqlite.gz",
+      "bytes": 375630,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/dcfcc453.sqlite.gz",
+      "label": "miaoli/dcfcc453.sqlite.gz",
+      "bytes": 651487,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/b4d2cf22.sqlite.gz",
+      "label": "miaoli/b4d2cf22.sqlite.gz",
+      "bytes": 15762476,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/5e0b4d84.sqlite.gz",
+      "label": "miaoli/5e0b4d84.sqlite.gz",
+      "bytes": 4570146,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/995c8c28.sqlite.gz",
+      "label": "miaoli/995c8c28.sqlite.gz",
+      "bytes": 9804628,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/5b3a93b8.sqlite.gz",
+      "label": "miaoli/5b3a93b8.sqlite.gz",
+      "bytes": 641054,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/0d8161e3.sqlite.gz",
+      "label": "miaoli/0d8161e3.sqlite.gz",
+      "bytes": 2455832,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/672b7015.sqlite.gz",
+      "label": "miaoli/672b7015.sqlite.gz",
+      "bytes": 1727931,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/f466274e.sqlite.gz",
+      "label": "miaoli/f466274e.sqlite.gz",
+      "bytes": 2054362,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/0bb9fa0a.sqlite.gz",
+      "label": "miaoli/0bb9fa0a.sqlite.gz",
+      "bytes": 17532830,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/miaoli/b2a6a9d1.sqlite.gz",
+      "label": "miaoli/b2a6a9d1.sqlite.gz",
+      "bytes": 1022647,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/unknown.sqlite.gz",
+      "label": "nantou/unknown.sqlite.gz",
+      "bytes": 13596,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/85a24b80.sqlite.gz",
+      "label": "nantou/85a24b80.sqlite.gz",
+      "bytes": 1562941,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/8b95c36c.sqlite.gz",
+      "label": "nantou/8b95c36c.sqlite.gz",
+      "bytes": 746559,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/8aa388cd.sqlite.gz",
+      "label": "nantou/8aa388cd.sqlite.gz",
+      "bytes": 260792,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/3237a185.sqlite.gz",
+      "label": "nantou/3237a185.sqlite.gz",
+      "bytes": 9654207,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/23463726.sqlite.gz",
+      "label": "nantou/23463726.sqlite.gz",
+      "bytes": 2542075,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/96f496db.sqlite.gz",
+      "label": "nantou/96f496db.sqlite.gz",
+      "bytes": 1729120,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/33c9d4f7.sqlite.gz",
+      "label": "nantou/33c9d4f7.sqlite.gz",
+      "bytes": 8118147,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/b4a40be3.sqlite.gz",
+      "label": "nantou/b4a40be3.sqlite.gz",
+      "bytes": 1028226,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/794dce8b.sqlite.gz",
+      "label": "nantou/794dce8b.sqlite.gz",
+      "bytes": 5202533,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/948d48e7.sqlite.gz",
+      "label": "nantou/948d48e7.sqlite.gz",
+      "bytes": 10859285,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/f67c555c.sqlite.gz",
+      "label": "nantou/f67c555c.sqlite.gz",
+      "bytes": 842340,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/98bb8d31.sqlite.gz",
+      "label": "nantou/98bb8d31.sqlite.gz",
+      "bytes": 1273708,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/nantou/e11468cc.sqlite.gz",
+      "label": "nantou/e11468cc.sqlite.gz",
+      "bytes": 1687381,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/unknown.sqlite.gz",
+      "label": "changhua/unknown.sqlite.gz",
+      "bytes": 12954,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/23ae7512.sqlite.gz",
+      "label": "changhua/23ae7512.sqlite.gz",
+      "bytes": 4069170,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/a5acf05e.sqlite.gz",
+      "label": "changhua/a5acf05e.sqlite.gz",
+      "bytes": 650213,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/caeaeb2a.sqlite.gz",
+      "label": "changhua/caeaeb2a.sqlite.gz",
+      "bytes": 2910010,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/c156be54.sqlite.gz",
+      "label": "changhua/c156be54.sqlite.gz",
+      "bytes": 2892276,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/eeab7430.sqlite.gz",
+      "label": "changhua/eeab7430.sqlite.gz",
+      "bytes": 6181188,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/678ab59a.sqlite.gz",
+      "label": "changhua/678ab59a.sqlite.gz",
+      "bytes": 12747752,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/4e42fa3e.sqlite.gz",
+      "label": "changhua/4e42fa3e.sqlite.gz",
+      "bytes": 3108418,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/5f43a682.sqlite.gz",
+      "label": "changhua/5f43a682.sqlite.gz",
+      "bytes": 2098376,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/dc5fba88.sqlite.gz",
+      "label": "changhua/dc5fba88.sqlite.gz",
+      "bytes": 2157962,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/5a5d8d4c.sqlite.gz",
+      "label": "changhua/5a5d8d4c.sqlite.gz",
+      "bytes": 996660,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/db4d1c20.sqlite.gz",
+      "label": "changhua/db4d1c20.sqlite.gz",
+      "bytes": 3350281,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/e2d64d24.sqlite.gz",
+      "label": "changhua/e2d64d24.sqlite.gz",
+      "bytes": 17161577,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/313a41de.sqlite.gz",
+      "label": "changhua/313a41de.sqlite.gz",
+      "bytes": 1979194,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/35abb26f.sqlite.gz",
+      "label": "changhua/35abb26f.sqlite.gz",
+      "bytes": 1892760,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/240a37da.sqlite.gz",
+      "label": "changhua/240a37da.sqlite.gz",
+      "bytes": 4068107,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/2c2fd9a1.sqlite.gz",
+      "label": "changhua/2c2fd9a1.sqlite.gz",
+      "bytes": 2986242,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/8d968c38.sqlite.gz",
+      "label": "changhua/8d968c38.sqlite.gz",
+      "bytes": 1748908,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/f52fa3c8.sqlite.gz",
+      "label": "changhua/f52fa3c8.sqlite.gz",
+      "bytes": 2728515,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/be1d4199.sqlite.gz",
+      "label": "changhua/be1d4199.sqlite.gz",
+      "bytes": 2912015,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/c1928091.sqlite.gz",
+      "label": "changhua/c1928091.sqlite.gz",
+      "bytes": 2642762,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/1d91ef88.sqlite.gz",
+      "label": "changhua/1d91ef88.sqlite.gz",
+      "bytes": 969197,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/63945cc3.sqlite.gz",
+      "label": "changhua/63945cc3.sqlite.gz",
+      "bytes": 1163227,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/4d3ea5b3.sqlite.gz",
+      "label": "changhua/4d3ea5b3.sqlite.gz",
+      "bytes": 1839779,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/5bf373d3.sqlite.gz",
+      "label": "changhua/5bf373d3.sqlite.gz",
+      "bytes": 3540259,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/ed99d3e4.sqlite.gz",
+      "label": "changhua/ed99d3e4.sqlite.gz",
+      "bytes": 2472469,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/changhua/b8408ca9.sqlite.gz",
+      "label": "changhua/b8408ca9.sqlite.gz",
+      "bytes": 5813832,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-city/unknown.sqlite.gz",
+      "label": "hsinchu-city/unknown.sqlite.gz",
+      "bytes": 19480,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-city/0ebf5244__01.sqlite.gz",
+      "label": "hsinchu-city/0ebf5244__01.sqlite.gz",
+      "bytes": 22503286,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-city/0ebf5244__02.sqlite.gz",
+      "label": "hsinchu-city/0ebf5244__02.sqlite.gz",
+      "bytes": 22487162,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hsinchu-city/0ebf5244__03.sqlite.gz",
+      "label": "hsinchu-city/0ebf5244__03.sqlite.gz",
+      "bytes": 22532906,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/unknown.sqlite.gz",
+      "label": "yunlin/unknown.sqlite.gz",
+      "bytes": 11335,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/ebca4eac.sqlite.gz",
+      "label": "yunlin/ebca4eac.sqlite.gz",
+      "bytes": 1624140,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/610fa9db.sqlite.gz",
+      "label": "yunlin/610fa9db.sqlite.gz",
+      "bytes": 1573944,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/dfdc59f3.sqlite.gz",
+      "label": "yunlin/dfdc59f3.sqlite.gz",
+      "bytes": 2822533,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/408a90b9.sqlite.gz",
+      "label": "yunlin/408a90b9.sqlite.gz",
+      "bytes": 1022142,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/67fcca71.sqlite.gz",
+      "label": "yunlin/67fcca71.sqlite.gz",
+      "bytes": 2934579,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/e7f31cdc.sqlite.gz",
+      "label": "yunlin/e7f31cdc.sqlite.gz",
+      "bytes": 876793,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/bf66fa6b.sqlite.gz",
+      "label": "yunlin/bf66fa6b.sqlite.gz",
+      "bytes": 1379788,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/801b7b0f.sqlite.gz",
+      "label": "yunlin/801b7b0f.sqlite.gz",
+      "bytes": 2582157,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/6d6a731a.sqlite.gz",
+      "label": "yunlin/6d6a731a.sqlite.gz",
+      "bytes": 1254874,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/b98c4a4d.sqlite.gz",
+      "label": "yunlin/b98c4a4d.sqlite.gz",
+      "bytes": 1826293,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/62e0cacc.sqlite.gz",
+      "label": "yunlin/62e0cacc.sqlite.gz",
+      "bytes": 14523572,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/273782c7.sqlite.gz",
+      "label": "yunlin/273782c7.sqlite.gz",
+      "bytes": 4436472,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/6ceb4610.sqlite.gz",
+      "label": "yunlin/6ceb4610.sqlite.gz",
+      "bytes": 1046538,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/6e13bd45.sqlite.gz",
+      "label": "yunlin/6e13bd45.sqlite.gz",
+      "bytes": 1270246,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/843fb313.sqlite.gz",
+      "label": "yunlin/843fb313.sqlite.gz",
+      "bytes": 1500026,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/4eae9606.sqlite.gz",
+      "label": "yunlin/4eae9606.sqlite.gz",
+      "bytes": 1948173,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/902bf8c4.sqlite.gz",
+      "label": "yunlin/902bf8c4.sqlite.gz",
+      "bytes": 9052291,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/89464324.sqlite.gz",
+      "label": "yunlin/89464324.sqlite.gz",
+      "bytes": 730455,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/93e8eb34.sqlite.gz",
+      "label": "yunlin/93e8eb34.sqlite.gz",
+      "bytes": 3838001,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/yunlin/2889d966.sqlite.gz",
+      "label": "yunlin/2889d966.sqlite.gz",
+      "bytes": 2627768,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/8e94b841.sqlite.gz",
+      "label": "chiayi-county/8e94b841.sqlite.gz",
+      "bytes": 3527161,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/687ed244.sqlite.gz",
+      "label": "chiayi-county/687ed244.sqlite.gz",
+      "bytes": 1666374,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/2b83d5ba.sqlite.gz",
+      "label": "chiayi-county/2b83d5ba.sqlite.gz",
+      "bytes": 132470,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/93e3a556.sqlite.gz",
+      "label": "chiayi-county/93e3a556.sqlite.gz",
+      "bytes": 3033338,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/79bf271e.sqlite.gz",
+      "label": "chiayi-county/79bf271e.sqlite.gz",
+      "bytes": 6623392,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/da3d5614.sqlite.gz",
+      "label": "chiayi-county/da3d5614.sqlite.gz",
+      "bytes": 1354012,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/aed02ad4.sqlite.gz",
+      "label": "chiayi-county/aed02ad4.sqlite.gz",
+      "bytes": 2210514,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/32ffe0b6.sqlite.gz",
+      "label": "chiayi-county/32ffe0b6.sqlite.gz",
+      "bytes": 4750740,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/9302b87c.sqlite.gz",
+      "label": "chiayi-county/9302b87c.sqlite.gz",
+      "bytes": 1003598,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/dcd3f115.sqlite.gz",
+      "label": "chiayi-county/dcd3f115.sqlite.gz",
+      "bytes": 1318356,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/bbcf2b8b.sqlite.gz",
+      "label": "chiayi-county/bbcf2b8b.sqlite.gz",
+      "bytes": 7349511,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/e3235445.sqlite.gz",
+      "label": "chiayi-county/e3235445.sqlite.gz",
+      "bytes": 4421369,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/e602c759.sqlite.gz",
+      "label": "chiayi-county/e602c759.sqlite.gz",
+      "bytes": 922694,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/6cd1ad1b.sqlite.gz",
+      "label": "chiayi-county/6cd1ad1b.sqlite.gz",
+      "bytes": 1242125,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/1a0c0da9.sqlite.gz",
+      "label": "chiayi-county/1a0c0da9.sqlite.gz",
+      "bytes": 1711043,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/6648b661.sqlite.gz",
+      "label": "chiayi-county/6648b661.sqlite.gz",
+      "bytes": 1204579,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/a9c9d868.sqlite.gz",
+      "label": "chiayi-county/a9c9d868.sqlite.gz",
+      "bytes": 152800,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/chiayi-county/2c6aec48.sqlite.gz",
+      "label": "chiayi-county/2c6aec48.sqlite.gz",
+      "bytes": 1093508,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/unknown.sqlite.gz",
+      "label": "pingtung/unknown.sqlite.gz",
+      "bytes": 17344,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/4e29020f.sqlite.gz",
+      "label": "pingtung/4e29020f.sqlite.gz",
+      "bytes": 286868,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/22e2a94d.sqlite.gz",
+      "label": "pingtung/22e2a94d.sqlite.gz",
+      "bytes": 2002343,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/02078a39.sqlite.gz",
+      "label": "pingtung/02078a39.sqlite.gz",
+      "bytes": 1219161,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/091a8f0a.sqlite.gz",
+      "label": "pingtung/091a8f0a.sqlite.gz",
+      "bytes": 172929,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/f52f4cbf.sqlite.gz",
+      "label": "pingtung/f52f4cbf.sqlite.gz",
+      "bytes": 8238431,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/515c3ee4.sqlite.gz",
+      "label": "pingtung/515c3ee4.sqlite.gz",
+      "bytes": 929210,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/6c19032f.sqlite.gz",
+      "label": "pingtung/6c19032f.sqlite.gz",
+      "bytes": 20339026,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/23176623.sqlite.gz",
+      "label": "pingtung/23176623.sqlite.gz",
+      "bytes": 979708,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/39598b35.sqlite.gz",
+      "label": "pingtung/39598b35.sqlite.gz",
+      "bytes": 3766952,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/ab7bb1ba.sqlite.gz",
+      "label": "pingtung/ab7bb1ba.sqlite.gz",
+      "bytes": 2142595,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/7a32837a.sqlite.gz",
+      "label": "pingtung/7a32837a.sqlite.gz",
+      "bytes": 842332,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/7805399d.sqlite.gz",
+      "label": "pingtung/7805399d.sqlite.gz",
+      "bytes": 200025,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/4fc6598f.sqlite.gz",
+      "label": "pingtung/4fc6598f.sqlite.gz",
+      "bytes": 4859208,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/c3f91845.sqlite.gz",
+      "label": "pingtung/c3f91845.sqlite.gz",
+      "bytes": 1970385,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/834d408c.sqlite.gz",
+      "label": "pingtung/834d408c.sqlite.gz",
+      "bytes": 297342,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/18443604.sqlite.gz",
+      "label": "pingtung/18443604.sqlite.gz",
+      "bytes": 972562,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/9e294d0b.sqlite.gz",
+      "label": "pingtung/9e294d0b.sqlite.gz",
+      "bytes": 126748,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/e63f6f2a.sqlite.gz",
+      "label": "pingtung/e63f6f2a.sqlite.gz",
+      "bytes": 506516,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/2fb04240.sqlite.gz",
+      "label": "pingtung/2fb04240.sqlite.gz",
+      "bytes": 6456230,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/55747c42.sqlite.gz",
+      "label": "pingtung/55747c42.sqlite.gz",
+      "bytes": 347608,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/54b68b37.sqlite.gz",
+      "label": "pingtung/54b68b37.sqlite.gz",
+      "bytes": 322919,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/f8400063.sqlite.gz",
+      "label": "pingtung/f8400063.sqlite.gz",
+      "bytes": 918015,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/4672548a.sqlite.gz",
+      "label": "pingtung/4672548a.sqlite.gz",
+      "bytes": 86318,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/14560a49.sqlite.gz",
+      "label": "pingtung/14560a49.sqlite.gz",
+      "bytes": 1491386,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/718ce03a.sqlite.gz",
+      "label": "pingtung/718ce03a.sqlite.gz",
+      "bytes": 3851296,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/d597ee64.sqlite.gz",
+      "label": "pingtung/d597ee64.sqlite.gz",
+      "bytes": 1761663,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/147e6814.sqlite.gz",
+      "label": "pingtung/147e6814.sqlite.gz",
+      "bytes": 754938,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/7e4c0dc6.sqlite.gz",
+      "label": "pingtung/7e4c0dc6.sqlite.gz",
+      "bytes": 2200039,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/ebdc32e6.sqlite.gz",
+      "label": "pingtung/ebdc32e6.sqlite.gz",
+      "bytes": 3334696,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/33c25afc.sqlite.gz",
+      "label": "pingtung/33c25afc.sqlite.gz",
+      "bytes": 112525,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/5ace84b3.sqlite.gz",
+      "label": "pingtung/5ace84b3.sqlite.gz",
+      "bytes": 1944271,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/3500ef4a.sqlite.gz",
+      "label": "pingtung/3500ef4a.sqlite.gz",
+      "bytes": 1821262,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/pingtung/1c2d2dec.sqlite.gz",
+      "label": "pingtung/1c2d2dec.sqlite.gz",
+      "bytes": 1384984,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/unknown.sqlite.gz",
+      "label": "hualien/unknown.sqlite.gz",
+      "bytes": 7548,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/9f93101b.sqlite.gz",
+      "label": "hualien/9f93101b.sqlite.gz",
+      "bytes": 1104706,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/a5639d84.sqlite.gz",
+      "label": "hualien/a5639d84.sqlite.gz",
+      "bytes": 201160,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/f040db5d.sqlite.gz",
+      "label": "hualien/f040db5d.sqlite.gz",
+      "bytes": 9102534,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/c7795e2d.sqlite.gz",
+      "label": "hualien/c7795e2d.sqlite.gz",
+      "bytes": 2753998,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/6dcf199d.sqlite.gz",
+      "label": "hualien/6dcf199d.sqlite.gz",
+      "bytes": 965074,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/f238c446.sqlite.gz",
+      "label": "hualien/f238c446.sqlite.gz",
+      "bytes": 2739225,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/543645c4.sqlite.gz",
+      "label": "hualien/543645c4.sqlite.gz",
+      "bytes": 1962529,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/d358dc04.sqlite.gz",
+      "label": "hualien/d358dc04.sqlite.gz",
+      "bytes": 1020674,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/e39afc34.sqlite.gz",
+      "label": "hualien/e39afc34.sqlite.gz",
+      "bytes": 1014001,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/1611fa02.sqlite.gz",
+      "label": "hualien/1611fa02.sqlite.gz",
+      "bytes": 15531702,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/3b7791c7.sqlite.gz",
+      "label": "hualien/3b7791c7.sqlite.gz",
+      "bytes": 376184,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/d41cfd9f.sqlite.gz",
+      "label": "hualien/d41cfd9f.sqlite.gz",
+      "bytes": 292285,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/hualien/509f8b05.sqlite.gz",
+      "label": "hualien/509f8b05.sqlite.gz",
+      "bytes": 997551,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/unknown.sqlite.gz",
+      "label": "taitung/unknown.sqlite.gz",
+      "bytes": 8766,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/12d4a66b.sqlite.gz",
+      "label": "taitung/12d4a66b.sqlite.gz",
+      "bytes": 1399004,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/d43b856b.sqlite.gz",
+      "label": "taitung/d43b856b.sqlite.gz",
+      "bytes": 11021418,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/c11e86d3.sqlite.gz",
+      "label": "taitung/c11e86d3.sqlite.gz",
+      "bytes": 230377,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/06827c11.sqlite.gz",
+      "label": "taitung/06827c11.sqlite.gz",
+      "bytes": 1015221,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/f79eb55b.sqlite.gz",
+      "label": "taitung/f79eb55b.sqlite.gz",
+      "bytes": 170426,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/2c38d873.sqlite.gz",
+      "label": "taitung/2c38d873.sqlite.gz",
+      "bytes": 1109628,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/a4e47437.sqlite.gz",
+      "label": "taitung/a4e47437.sqlite.gz",
+      "bytes": 688620,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/bec47374.sqlite.gz",
+      "label": "taitung/bec47374.sqlite.gz",
+      "bytes": 669709,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/038645d8.sqlite.gz",
+      "label": "taitung/038645d8.sqlite.gz",
+      "bytes": 131249,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/e931b8f1.sqlite.gz",
+      "label": "taitung/e931b8f1.sqlite.gz",
+      "bytes": 316536,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/f3c7e4f8.sqlite.gz",
+      "label": "taitung/f3c7e4f8.sqlite.gz",
+      "bytes": 153237,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/fa4b.sqlite.gz",
+      "label": "taitung/fa4b.sqlite.gz",
+      "bytes": 51679,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/8b97b588.sqlite.gz",
+      "label": "taitung/8b97b588.sqlite.gz",
+      "bytes": 83964,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/ed09f4a1.sqlite.gz",
+      "label": "taitung/ed09f4a1.sqlite.gz",
+      "bytes": 734248,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/ca00c52c.sqlite.gz",
+      "label": "taitung/ca00c52c.sqlite.gz",
+      "bytes": 764346,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/taitung/c956e86c.sqlite.gz",
+      "label": "taitung/c956e86c.sqlite.gz",
+      "bytes": 736824,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kinmen/757bccdf.sqlite.gz",
+      "label": "kinmen/757bccdf.sqlite.gz",
+      "bytes": 270035,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kinmen/dbe1e6a1.sqlite.gz",
+      "label": "kinmen/dbe1e6a1.sqlite.gz",
+      "bytes": 8686,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kinmen/287e7156.sqlite.gz",
+      "label": "kinmen/287e7156.sqlite.gz",
+      "bytes": 1672651,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kinmen/65173e13.sqlite.gz",
+      "label": "kinmen/65173e13.sqlite.gz",
+      "bytes": 2634000,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kinmen/36339910.sqlite.gz",
+      "label": "kinmen/36339910.sqlite.gz",
+      "bytes": 996599,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/kinmen/aa17202f.sqlite.gz",
+      "label": "kinmen/aa17202f.sqlite.gz",
+      "bytes": 1796595,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/penghu/unknown.sqlite.gz",
+      "label": "penghu/unknown.sqlite.gz",
+      "bytes": 15509,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/penghu/e1ee1f7e.sqlite.gz",
+      "label": "penghu/e1ee1f7e.sqlite.gz",
+      "bytes": 161054,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/penghu/5df6904d.sqlite.gz",
+      "label": "penghu/5df6904d.sqlite.gz",
+      "bytes": 94867,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/penghu/6a9fab77.sqlite.gz",
+      "label": "penghu/6a9fab77.sqlite.gz",
+      "bytes": 1355505,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/penghu/47a6b16d.sqlite.gz",
+      "label": "penghu/47a6b16d.sqlite.gz",
+      "bytes": 537747,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/penghu/0bab23a9.sqlite.gz",
+      "label": "penghu/0bab23a9.sqlite.gz",
+      "bytes": 459045,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/penghu/035eee7d.sqlite.gz",
+      "label": "penghu/035eee7d.sqlite.gz",
+      "bytes": 5410706,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/lienchiang/unknown.sqlite.gz",
+      "label": "lienchiang/unknown.sqlite.gz",
+      "bytes": 10745,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/lienchiang/c3f268da.sqlite.gz",
+      "label": "lienchiang/c3f268da.sqlite.gz",
+      "bytes": 101606,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/lienchiang/93b1fe2a.sqlite.gz",
+      "label": "lienchiang/93b1fe2a.sqlite.gz",
+      "bytes": 267537,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/lienchiang/c29af7c4.sqlite.gz",
+      "label": "lienchiang/c29af7c4.sqlite.gz",
+      "bytes": 42812,
+      "budgetBytes": 47185920,
+      "ok": true
+    },
+    {
+      "file": "data/db/district/lienchiang/33ce22d8.sqlite.gz",
+      "label": "lienchiang/33ce22d8.sqlite.gz",
+      "bytes": 42211,
+      "budgetBytes": 47185920,
+      "ok": true
+    }
+  ],
+  "warnings": []
+}
