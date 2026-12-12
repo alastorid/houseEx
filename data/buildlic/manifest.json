@@ -1,174 +1,174 @@
 {
-  "version": "2026-12-10",
+  "version": "2026-12-12",
   "totalRecords": 117259,
   "districts": {
     "unknown": {
       "path": "data/buildlic/50d8b4a941.json.gz",
       "recordCount": 596,
       "compressedBytes": 145660,
-      "hash": "f1806e4a716fd0c50e0c89f51f21a99170951d8e4b6eb427c2db01f967f4b97e"
+      "hash": "cbb456670a539cb8931dfb35fa3283fbbebf27d529f33f40ef06a902e71c9d79"
     },
     "二林鎮": {
       "path": "data/buildlic/23ae7512de.json.gz",
       "recordCount": 4087,
       "compressedBytes": 438469,
-      "hash": "d022c6a8daac1fd5e92dcb1f1ba3bed101cf515f098ea09179184eafc814cb82"
+      "hash": "45150073b19f971ff37ab9f8a6ee44ebf559c3ca3c4665655721e769714722e3"
     },
     "二水鄉": {
       "path": "data/buildlic/a5acf05e74.json.gz",
       "recordCount": 767,
       "compressedBytes": 86832,
-      "hash": "6fea9d5dc2b6442e10a2c2182626f8acf1d940f4c9a048ce2383d8a271c00e1b"
+      "hash": "3efe4a242d4171e995d807ab8aa59f503879f0b89c9490a619b2a8b2ee5d6cbe"
     },
     "伸港鄉": {
       "path": "data/buildlic/caeaeb2a76.json.gz",
       "recordCount": 4737,
       "compressedBytes": 495703,
-      "hash": "71e6882e9526a52ff56d7c2c4d7a8d7fa06d3ff800038fb3f42e00142e4d4ada"
+      "hash": "886fe30c2485372a2cc76da46f3b7c1b8612b8aba2ed203dc433c9ef1bc526f6"
     },
     "北斗鎮": {
       "path": "data/buildlic/c156be544b.json.gz",
       "recordCount": 4874,
       "compressedBytes": 476714,
-      "hash": "65d270e301df60489dfd66da024d7000ce7cdb44177a572e8f2d9dd523ede86d"
+      "hash": "c1b275e6c08992fd2360d6976001ffeae854ee6c593a767f91d0c5dc232bc56a"
     },
     "和美鎮": {
       "path": "data/buildlic/eeab7430c3.json.gz",
       "recordCount": 9099,
       "compressedBytes": 1007065,
-      "hash": "a85d6edd500ca6adfeec3c6e0157be372e9aae61b505e3b983c1c8a0a57e1ded"
+      "hash": "77730a16a61eb1072afe27e70dc3707942e8df95d05c83ce1875fb00eeacba95"
     },
     "員林市": {
       "path": "data/buildlic/678ab59a84.json.gz",
       "recordCount": 3996,
       "compressedBytes": 658007,
-      "hash": "05da2b5e5cea1fbdb1a10cef09702f1fe0636a813b476d88205e60a7e530d66b"
+      "hash": "cc26974ca1d2939e03b7865c59be191586088a16f7cc78053af7033c777c8d92"
     },
     "員林鎮": {
       "path": "data/buildlic/412f0266be.json.gz",
       "recordCount": 193,
       "compressedBytes": 77584,
-      "hash": "18a3ddba30c8c1b3d3baa7547223f46b4b99014d55966716e691445697fd9cf5"
+      "hash": "c090503f0ed694c6a7a8aa4ba20890c6b2a6c05390dcafe5d95c65ee06eede40"
     },
     "埔心鄉": {
       "path": "data/buildlic/4e42fa3e5c.json.gz",
       "recordCount": 2798,
       "compressedBytes": 318065,
-      "hash": "b488b959167439a005d6535d77acf8f817391f69cfaa3602295f129bc10fb3c0"
+      "hash": "e29bc09d30e0a5ca1c78f53143e8a9860e9872102ad867f2e9d3aaa13b62e214"
     },
     "埔鹽鄉": {
       "path": "data/buildlic/5f43a68219.json.gz",
       "recordCount": 1754,
       "compressedBytes": 199158,
-      "hash": "075a86f5030b5cfed63fea45c7bc0219ee631bc7eac5b61a3a4eb7844040a1d7"
+      "hash": "054b21929c54e36d2c6d8d5e2f2393eac29292a82e8331b844b2d397418a438b"
     },
     "埤頭鄉": {
       "path": "data/buildlic/dc5fba8898.json.gz",
       "recordCount": 2208,
       "compressedBytes": 229326,
-      "hash": "13520fd2e70ff7c74f204121456169852d882ad4d94c3673aebbc7cdc250d63f"
+      "hash": "019d8330a0701fce0c4c4b3cbac0220ec41d0cabd2abfab73f55f9c177a24d8e"
     },
     "大城鄉": {
       "path": "data/buildlic/5a5d8d4cbb.json.gz",
       "recordCount": 616,
       "compressedBytes": 73953,
-      "hash": "1e9fbaafb9ea34fe81d405fe098391ff4ce68673d197a5a50e449d40ea56d044"
+      "hash": "6b92f44ffaeef0a231c3ea187e15da64e679be2e40f3503ecd1e787feb4ad310"
     },
     "大村鄉": {
       "path": "data/buildlic/db4d1c20b6.json.gz",
       "recordCount": 2233,
       "compressedBytes": 284969,
-      "hash": "c3c21b06f071bf7bc6c6936ca73e0fdb2f9a27b409000187babf8adcbfa66222"
+      "hash": "8278b9fdc524932080483646ac1d93fa07744a00b5a7149ec651cac07d572ea7"
     },
     "彰化市": {
       "path": "data/buildlic/e2d64d2483.json.gz",
       "recordCount": 27998,
       "compressedBytes": 2898959,
-      "hash": "921a185f0c659bdc9acda079054216efdd6a7c84aae4f8c984e232632766abbf"
+      "hash": "16426664ceaa8ab73e0b8e08266b64d8509b4f56610551e89e1e0d6cc9f85b17"
     },
     "永靖鄉": {
       "path": "data/buildlic/313a41deb5.json.gz",
       "recordCount": 2048,
       "compressedBytes": 221207,
-      "hash": "18f67f6975829770df967c2793b60743eefaf977acdfbc1be936ad59408eca81"
+      "hash": "9c523b560a85fd896ae13ff2a681905e04fefb9e40eb050899425ea0c69cd902"
     },
     "溪州鄉": {
       "path": "data/buildlic/35abb26f2e.json.gz",
       "recordCount": 2132,
       "compressedBytes": 227710,
-      "hash": "e7cb0959167e058961b286e776f8beb34d1c6c69dc6236802280bea427ea9dbf"
+      "hash": "2b5e306e8cb696b118f5b11d59cbf6e8bfa90fc2274264a76738d711b69339c3"
     },
     "溪湖鎮": {
       "path": "data/buildlic/240a37da0a.json.gz",
       "recordCount": 6938,
       "compressedBytes": 675522,
-      "hash": "58b07840b578fdcb4c0135cea66b5a2247777728d107ec055a3e2f6e96d34c8d"
+      "hash": "2499907e03e2d52be72d8f27598d208501a96e25ba4786cd4908bd213e9fcbeb"
     },
     "田中鎮": {
       "path": "data/buildlic/2c2fd9a1f6.json.gz",
       "recordCount": 4271,
       "compressedBytes": 453709,
-      "hash": "eaae9b50b0cc78dc9aa8bdf4b2742d9659e6d86e0942ce98aa46c67a4615be3f"
+      "hash": "c50fe27d113f8062e026dbd9f4c49cf45ead0a04fbd0fc84d453f330ff0a40be"
     },
     "田尾鄉": {
       "path": "data/buildlic/8d968c3878.json.gz",
       "recordCount": 2003,
       "compressedBytes": 208530,
-      "hash": "91cb2c26e0016e5a0739a70f5f6ccff7a2551937f1dc50b8ab2ee4d7e449a22d"
+      "hash": "512e23cf4e3cf43fe4c5ad9909ba4b46852e13c2b9b3e01b0b1e0190b2dc78e9"
     },
     "社頭鄉": {
       "path": "data/buildlic/f52fa3c8b2.json.gz",
       "recordCount": 3874,
       "compressedBytes": 405080,
-      "hash": "c2b054edc820e53aa9b8582f3e50642d31ef9bec84427638e5e05e69e5d9f2b7"
+      "hash": "082e0e2b3dae528bf3cac17c435c9d4d75497f1c094220995bd9e2967c0e4e08"
     },
     "福興鄉": {
       "path": "data/buildlic/be1d41997c.json.gz",
       "recordCount": 7332,
       "compressedBytes": 681546,
-      "hash": "e2ad97f3c6642d09a47e0cdb067688ff3309ae3090078f60e5ad897db2126080"
+      "hash": "7b99e8cf1bdff4d98518a751bcdd637ad9e13304090300600c8a5a6d6dde11b4"
     },
     "秀水鄉": {
       "path": "data/buildlic/c192809108.json.gz",
       "recordCount": 4521,
       "compressedBytes": 452491,
-      "hash": "5dfb8d9d06873059f4a1f4a215ca24a7a6d706df6a8f9a37c2996f993343342e"
+      "hash": "6e4c0c848d698664f8907671b1c95884eab854d995d4b944a7a939e8aa0d1501"
     },
     "竹塘鄉": {
       "path": "data/buildlic/1d91ef888f.json.gz",
       "recordCount": 780,
       "compressedBytes": 74071,
-      "hash": "1d71ae4a166d921eae2b528081d9bc80ac8bc13490863cf18dad1b5f5938dfc3"
+      "hash": "f24b42e2ce392c43364382af695880def9079d38a031448d80f47f8a36982657"
     },
     "線西鄉": {
       "path": "data/buildlic/63945cc338.json.gz",
       "recordCount": 2398,
       "compressedBytes": 295220,
-      "hash": "a6e075010a21f0d8cb104e38d52bc2e78a126d8f0fac944a9968e3c6da34afa3"
+      "hash": "5c66e38f04d8a2740e7fe09299d411188af5e439096074ad848efd2b9e38a656"
     },
     "芬園鄉": {
       "path": "data/buildlic/4d3ea5b3aa.json.gz",
       "recordCount": 1762,
       "compressedBytes": 182941,
-      "hash": "18f794040fe3e6fea64b22145293791362557ae077064bf8155eace0a0457e32"
+      "hash": "023f4b152916a99ad2e8e797c8d86bceb0987868a8eca79021fcfe9dda3cd5ae"
     },
     "花壇鄉": {
       "path": "data/buildlic/5bf373d35e.json.gz",
       "recordCount": 3703,
       "compressedBytes": 427784,
-      "hash": "590bcd9bf494681683cfb9b555526eddcc4a42a4a6570633e4b6d02596a9b779"
+      "hash": "c1c7eb7623b2dbfdafa95caa1d2bf063e82517147f399db7fc3c94dff8759fa8"
     },
     "芳苑鄉": {
       "path": "data/buildlic/ed99d3e495.json.gz",
       "recordCount": 1566,
       "compressedBytes": 222850,
-      "hash": "28a5b142aa1ec603aeabeecaa2ddd5e55a6118fd9a72326a775c654f0a376059"
+      "hash": "8dee1f359f8fc2f1f77b039dc5e02d078da8c704cac383e73feaee80e44bbf6f"
     },
     "鹿港鎮": {
       "path": "data/buildlic/b8408ca928.json.gz",
       "recordCount": 8814,
       "compressedBytes": 1019021,
-      "hash": "17ce2e558f7865f6a83cfc5286603232e82d4a2794a87c047d538e7879aa31dc"
+      "hash": "f8b84ae3ab8120e5ece09636911aff0532cfc7efa298cdb4f00c61c8f17cb290"
     }
   }
 }
